@@ -1,0 +1,5 @@
+# dsh-connect-opencode bundle：设置页 + 宿主路由。
+# 模型本身由 llm-pi-ai 的 opencode 路由提供（OpenAI 兼容，指向本地桥 8799），本插件只负责管理界面与桥的生命周期。
+- insert:
+    - id: dsh-connect-opencode
+      name: dsh-connect-opencode
